@@ -13,11 +13,12 @@
   <a href="https://github.com/duduBmoon21"><b>My earlier GitHub</b></a>
 </p>
 
-## `SELECT * FROM projects LIMIT 4;`
+## `SELECT * FROM projects LIMIT 5;`
 
 <p align="center">
+  <a href="https://meriway.elcreates.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/meriway-dark.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/meriway-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/meriway-wide-dark.webp"><img src="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/meriway-wide-light.webp" width="804" alt="Meriway: ride apps for companies, in their own name and colours."></picture></a>
   <a href="https://paylater-web.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/paylater-dark.webp"><img src="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/paylater-light.webp" width="400" alt="PayLater: buy now, pay in four. Made for Ethiopia."></picture></a>
-  <a href="https://ridex-app-site.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/ridex-dark.webp"><img src="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/ridex-light.webp" width="400" alt="RideX: rides with the fare shown first."></picture></a>
+  <a href="https://ridex-app.elcreates.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/ridex-dark.webp"><img src="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/ridex-light.webp" width="400" alt="RideX: rides with the fare shown first, in seven languages."></picture></a>
   <a href="https://moon-pos-qa.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/moonpos-dark.webp"><img src="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/moonpos-light.webp" width="400" alt="Moon POS: runs a whole night from one screen."></picture></a>
   <a href="https://moonlight.qa.elcreates.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/moonlight-dark.webp"><img src="https://raw.githubusercontent.com/eleanortefera/eleanortefera/main/assets/moonlight-light.webp" width="400" alt="Moonlight: a nightlife site with VIP booking."></picture></a>
 </p>
@@ -44,6 +45,7 @@ Two more with the code open: [Lumi](https://github.com/eleanortefera/lumi-rag-ap
 | :-- | :-- |
 | Languages | JavaScript, TypeScript, Python, PHP |
 | Interface | React, Next.js |
+| Mobile apps | Flutter |
 | Logic | Laravel, Django, Express |
 | Data | MySQL, PostgreSQL |
 | Intelligence | LangChain, retrieval (RAG) |
@@ -68,16 +70,6 @@ Two more with the code open: [Lumi](https://github.com/eleanortefera/lumi-rag-ap
 | vibes |
 | :-- |
 | Positive and playful |
-
-</details>
-
-<details>
-<summary><code>DELETE FROM developers WHERE name = 'Eleanor';</code></summary>
-
-```
-ERROR:  permission denied for table developers
-HINT:   Try INSERT INTO inbox instead.
-```
 
 </details>
 
